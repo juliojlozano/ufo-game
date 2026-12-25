@@ -1,0 +1,25 @@
+<div class="records-container">
+
+  <h2>🏆 Top 10 Records Globales</h2>
+
+  <ul>
+    <li *ngFor="let item of globalRecords; let i = index">
+      <strong>{{ i + 1 }}.</strong> {{ item.username }} — {{ item.punctuation }}
+    </li>
+  </ul>
+
+  <hr>
+
+  <h2>👤 Tus Records</h2>
+
+  <div *ngIf="!token">
+    Debes iniciar sesión para ver tus records.
+  </div>
+
+  <ul *ngIf="token">
+    <li *ngFor="let item of userRecords">
+      {{ item.punctuation }} puntos — {{ item.date }}
+    </li>
+  </ul>
+
+</div>

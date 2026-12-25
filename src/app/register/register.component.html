@@ -1,0 +1,35 @@
+<div class="register-container">
+  <div class="register-box">
+    <h2>Registro</h2>
+
+    <form [formGroup]="form" (ngSubmit)="register()">
+
+      <!-- USERNAME -->
+      <label>Username</label>
+      <input 
+        formControlName="username"
+        autocomplete="new-username"
+        (input)="onTypingUsername()"
+        placeholder="Introduce tu usuario"
+      >
+
+      <div *ngIf="usernameAvailable === false" class="error">
+        ❌ Este nombre de usuario ya existe
+      </div>
+
+      <div *ngIf="usernameAvailable === true" class="success">
+        ✔ Disponible
+      </div>
+
+      <!-- EMAIL -->
+      <label>Email</label>
+      <input formControlName="email" type="email" placeholder="correo@ejemplo.com">
+
+      <!-- PASSWORD -->
+      <label>Password</label>
+      <input formControlName="password" type="password" placeholder="Mínimo 4 caracteres">
+
+      <button type="submit">Registrar</button>
+    </form>
+  </div>
+</div>

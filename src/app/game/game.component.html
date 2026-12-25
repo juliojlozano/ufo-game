@@ -1,0 +1,18 @@
+<div class="game-wrapper">
+
+  <!-- MISIL (misma posición inicial que en la práctica 1) -->
+  <img #missile
+       id="missile"
+       src="assets/ufo/missile.png"
+       style="left:300px; bottom:10px; height:70px; width:40px; position:absolute;">
+
+  <!-- CONTENEDOR DE OVNIS -->
+  <div #ufoContainer class="ufo-container"></div>
+
+  <!-- PUNTOS -->
+  <div id="points" class="points">{{ score }}</div>
+
+  <!-- TIEMPO -->
+  <div id="timeBox" class="timer">{{ timeLeft }}</div>
+
+</div>

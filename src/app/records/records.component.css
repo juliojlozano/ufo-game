@@ -1,0 +1,25 @@
+.records-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  color: white;
+  background: rgba(0,0,0,0.5);
+  border-radius: 12px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
